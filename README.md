@@ -29,9 +29,13 @@ A comprehensive Flutter application for managing card games, tracking scores, an
 
 ## Screenshots
 
-| Home Screen | Game Session | Statistics |
+| Home Screen | Card Details |
+| :---: | :---: |
+| <img src="assets/images/home.png" width="250" alt="Home Screen"/> | <img src="assets/images/detail.png" width="250" alt="Card Details"/> |
+
+| Add Card | Edit Card | Empty State |
 | :---: | :---: | :---: |
-| <img src="assets/images/screenshot1.png" width="250" alt="Home Screen"/> | <img src="assets/images/screenshot2.png" width="250" alt="Game Session"/> | <img src="assets/images/screenshot3.png" width="250" alt="Statistics"/> |
+| <img src="assets/images/add_card.png" width="250" alt="Add Card"/> | <img src="assets/images/edit_card.png" width="250" alt="Edit Card"/> | <img src="assets/images/empty.png" width="250" alt="Empty State"/> |
 
 ---
 
